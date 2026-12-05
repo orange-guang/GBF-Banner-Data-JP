@@ -23,6 +23,9 @@ jobs:
       - name: Update SSR JP/EN item index from gbf.wiki
         run: python scripts/build_item_index.py
 
+      - name: Merge Chinese names and nicknames from gbf.huijiwiki.com
+        run: python scripts/merge_huiji_aliases.py || true
+
       - name: Sync recent banners and enrich with Japanese names
         run: python scripts/sync_from_hywell.py --days 45
 

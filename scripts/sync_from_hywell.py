@@ -198,10 +198,16 @@ def main() -> int:
             continue
 
         enriched = _enrich_banner(body, item_index, char_map)
-        # 若本地已有实机归档的 random_key，保留不覆盖
+        # 兼容 hyw-ell 的 info["key"] 与实机接口的 info["random_key"]，保证官方卡池横幅图可直出
         prev_entry = dir_by_path.get(local_rel) or {}
-        if prev_entry.get("random_key") and not enriched["info"].get("random_key"):
-            enriched["info"]["random_key"] = prev_entry["random_key"]
+        resolved_rkey = str(
+            enriched["info"].get("random_key")
+            or enriched["info"].get("key")
+            or prev_entry.get("random_key")
+            or ""
+        ).strip()
+        if resolved_rkey:
+            enriched["info"]["random_key"] = resolved_rkey
 
         target_file.parent.mkdir(parents=True, exist_ok=True)
         tmp = target_file.with_suffix(".tmp")
@@ -212,7 +218,7 @@ def main() -> int:
         dr = info.get("drawRates") or {}
         dir_by_path[local_rel] = {
             "id": str(info.get("id") or entry.get("id") or target_file.stem),
-            "random_key": str(info.get("random_key") or prev_entry.get("random_key") or ""),
+            "random_key": resolved_rkey,
             "name": str(info.get("name") or entry.get("name") or ""),
             "start": str(info.get("start") or entry.get("start") or ""),
             "end": str(info.get("end") or entry.get("end") or ""),
