@@ -127,7 +127,8 @@ def main() -> int:
             en = str(w.get("name") or "").strip()
             jp = str(w.get("jpname") or "").strip()
             prev = items.get(wid) or {}
-            items[wid] = {
+            row = dict(prev)
+            row.update({
                 "id": wid,
                 "type": str(w.get("type") or prev.get("type") or "Weapon").strip(),
                 "rarity": "SS Rare",
@@ -135,7 +136,8 @@ def main() -> int:
                 "enname": en or str(prev.get("enname") or ""),
                 "character_jp": str(prev.get("character_jp") or ""),
                 "character_en": str(prev.get("character_en") or ""),
-            }
+            })
+            items[wid] = row
     except (HTTPError, URLError, OSError, ValueError) as e:
         print(f"[warn] weapons fetch failed: {e}", file=sys.stderr)
 
@@ -155,7 +157,8 @@ def main() -> int:
             en = str(s.get("name") or "").strip()
             jp = str(s.get("jpname") or "").strip()
             prev = items.get(sid) or {}
-            items[sid] = {
+            row = dict(prev)
+            row.update({
                 "id": sid,
                 "type": "Summon",
                 "rarity": "SS Rare",
@@ -163,7 +166,8 @@ def main() -> int:
                 "enname": en or str(prev.get("enname") or ""),
                 "character_jp": "",
                 "character_en": "",
-            }
+            })
+            items[sid] = row
     except (HTTPError, URLError, OSError, ValueError) as e:
         print(f"[warn] summons fetch failed: {e}", file=sys.stderr)
 

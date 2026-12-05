@@ -89,7 +89,8 @@ def archive_banner_dict(banner: dict[str, Any]) -> Path:
         prev = idx_items.get(rid) or {}
         jp_name = str(it.get("jpname") or it.get("name") or prev.get("jpname") or "").strip()
         jp_char = str(it.get("character_jp") or it.get("character") or prev.get("character_jp") or "").strip()
-        idx_items[rid] = {
+        row = dict(prev)
+        row.update({
             "id": rid,
             "type": str(it.get("type") or prev.get("type") or "Weapon").strip(),
             "rarity": "SS Rare",
@@ -97,7 +98,8 @@ def archive_banner_dict(banner: dict[str, Any]) -> Path:
             "enname": str(prev.get("enname") or ""),
             "character_jp": jp_char,
             "character_en": str(prev.get("character_en") or ""),
-        }
+        })
+        idx_items[rid] = row
     idx_payload = {
         "version": "1.0",
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
