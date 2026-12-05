@@ -111,6 +111,7 @@
       "cum_rate2": 0.042,
       "rate_up": false,
       "character": "Farrah",
+      "jpname": "レゾリュートソード",
       "character_jp": "ファラ"
     },
     {
@@ -1025,6 +1026,7 @@
       "cum_rate2": 0.879,
       "rate_up": true,
       "character": "Manu Ponumau",
+      "jpname": "マッシブ・メンター・ドリル",
       "character_jp": "マヌ＝ポヌマウ"
     },
     {
@@ -1129,6 +1131,7 @@
       "cum_rate2": 1.01,
       "rate_up": false,
       "character": "Felluca",
+      "jpname": "アイナ・アラカイ",
       "character_jp": "フェルルカ"
     },
     {
@@ -1713,6 +1716,7 @@
       "cum_rate2": 1.488,
       "rate_up": false,
       "character": "Ayer",
+      "jpname": "イグナイトバンテージ",
       "character_jp": "アイル"
     },
     {
@@ -2207,6 +2211,7 @@
       "cum_rate2": 1.965,
       "rate_up": false,
       "character": "Uruki",
+      "jpname": "なかよしペンギンさん",
       "character_jp": "ウルキ"
     },
     {
@@ -2296,6 +2301,7 @@
       "cum_rate2": 2.048,
       "rate_up": false,
       "character": "Cocopio",
+      "jpname": "護尊紅刃",
       "character_jp": "ココピオ"
     },
     {

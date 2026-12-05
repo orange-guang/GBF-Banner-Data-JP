@@ -1076,6 +1076,7 @@
       "cum_rate2": 1.008,
       "rate_up": false,
       "character": "Manu Ponumau",
+      "jpname": "マッシブ・メンター・ドリル",
       "character_jp": "マヌ＝ポヌマウ"
     },
     {
@@ -1180,6 +1181,7 @@
       "cum_rate2": 1.134,
       "rate_up": false,
       "character": "Felluca",
+      "jpname": "アイナ・アラカイ",
       "character_jp": "フェルルカ"
     },
     {
@@ -2484,6 +2486,7 @@
       "cum_rate2": 1.992,
       "rate_up": false,
       "character": "Uruki",
+      "jpname": "なかよしペンギンさん",
       "character_jp": "ウルキ"
     },
     {
@@ -2633,6 +2636,7 @@
       "cum_rate2": 2.052,
       "rate_up": false,
       "character": "Cocopio",
+      "jpname": "護尊紅刃",
       "character_jp": "ココピオ"
     },
     {
