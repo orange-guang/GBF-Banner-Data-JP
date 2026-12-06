@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T07:30:25Z",
+  "updated_at": "2026-12-06T10:00:11Z",
   "count": 2362,
   "characters": {
     "abby": "アビー",
@@ -1904,7 +1904,7 @@
       "rarity": "SS Rare",
       "jpname": "誓いと洗礼の剣",
       "enname": "Brand of Binding Oath",
-      "character_jp": "",
+      "character_jp": "セルエル",
       "character_en": ""
     },
     "1040019500": {
@@ -4064,7 +4064,7 @@
       "rarity": "SS Rare",
       "jpname": "六韜軍配",
       "enname": "War Fan of Secret Teachings",
-      "character_jp": "",
+      "character_jp": "アルタイル",
       "character_en": ""
     },
     "1040115400": {
@@ -4820,7 +4820,7 @@
       "rarity": "SS Rare",
       "jpname": "ローゼンメイデン",
       "enname": "Rosen Maiden",
-      "character_jp": "",
+      "character_jp": "ロゼッタ",
       "character_en": ""
     },
     "1040202100": {
@@ -5648,7 +5648,7 @@
       "rarity": "SS Rare",
       "jpname": "ピンキーニードル",
       "enname": "Pinkie Needle",
-      "character_jp": "",
+      "character_jp": "メーテラ",
       "character_en": ""
     },
     "1040211900": {
@@ -5990,7 +5990,7 @@
       "rarity": "SS Rare",
       "jpname": "ユキハネ",
       "enname": "Snowbane",
-      "character_jp": "",
+      "character_jp": "ミリン",
       "character_en": ""
     },
     "1040215700": {
@@ -9050,7 +9050,7 @@
       "rarity": "SS Rare",
       "jpname": "星屑の聖杖",
       "enname": "Stardust Holly Rod",
-      "character_jp": "",
+      "character_jp": "アルルメイヤ",
       "character_en": ""
     },
     "1040409200": {
@@ -9689,7 +9689,7 @@
       "rarity": "SS Rare",
       "jpname": "ホーリーナイトセプター",
       "enname": "Holy Night Scepter",
-      "character_jp": "",
+      "character_jp": "マギサ",
       "character_en": ""
     },
     "1040416300": {
@@ -9878,7 +9878,7 @@
       "rarity": "SS Rare",
       "jpname": "トロピカルウィンター",
       "enname": "Tropical Winter",
-      "character_jp": "",
+      "character_jp": "ネモネ",
       "character_en": ""
     },
     "1040418400": {
@@ -9887,7 +9887,7 @@
       "rarity": "SS Rare",
       "jpname": "セイントクリスタル",
       "enname": "Saintly Crystal",
-      "character_jp": "",
+      "character_jp": "リリィ",
       "character_en": ""
     },
     "1040418500": {
@@ -9977,7 +9977,7 @@
       "rarity": "SS Rare",
       "jpname": "サイレントナイトリークス",
       "enname": "Forbidden Silence",
-      "character_jp": "",
+      "character_jp": "アンスリア",
       "character_en": ""
     },
     "1040419500": {
@@ -9986,7 +9986,7 @@
       "rarity": "SS Rare",
       "jpname": "第十酉行杖",
       "enname": "Tenth Crest of the Clutch",
-      "character_jp": "",
+      "character_jp": "マキラ",
       "character_en": ""
     },
     "1040419600": {
@@ -10130,7 +10130,7 @@
       "rarity": "SS Rare",
       "jpname": "セイントファウンテン",
       "enname": "Saintly Fountain",
-      "character_jp": "",
+      "character_jp": "エウロペ",
       "character_en": ""
     },
     "1040421200": {
@@ -11336,7 +11336,7 @@
       "rarity": "SS Rare",
       "jpname": "セイントスタークラッカー",
       "enname": "Jolly Starcracker",
-      "character_jp": "",
+      "character_jp": "マリー",
       "character_en": ""
     },
     "1040508800": {
@@ -11606,7 +11606,7 @@
       "rarity": "SS Rare",
       "jpname": "レイガン",
       "enname": "Ray Gun",
-      "character_jp": "",
+      "character_jp": "ミュオン",
       "character_en": ""
     },
     "1040511800": {
@@ -13631,7 +13631,7 @@
       "rarity": "SS Rare",
       "jpname": "第二丑行柔爪",
       "enname": "Second Boss of the Herd",
-      "character_jp": "",
+      "character_jp": "シャトラ",
       "character_en": ""
     },
     "1040617100": {
@@ -15179,7 +15179,7 @@
       "rarity": "SS Rare",
       "jpname": "エキササイズ・リース",
       "enname": "Training Wreath",
-      "character_jp": "",
+      "character_jp": "フィオリト",
       "character_en": ""
     },
     "1040712200": {
@@ -15746,7 +15746,7 @@
       "rarity": "SS Rare",
       "jpname": "スノウリィメビウス",
       "enname": "Snowy Mobius Strip",
-      "character_jp": "",
+      "character_jp": "クラリス",
       "character_en": ""
     },
     "1040802800": {
@@ -18140,7 +18140,7 @@
       "rarity": "SS Rare",
       "jpname": "清めと祓いの刃",
       "enname": "Blade of Purification",
-      "character_jp": "",
+      "character_jp": "ナルメア",
       "character_en": ""
     },
     "1040911800": {
@@ -18374,7 +18374,7 @@
       "rarity": "SS Rare",
       "jpname": "ストロベリースイング",
       "enname": "Strawberry Slasher",
-      "character_jp": "",
+      "character_jp": "カイン",
       "character_en": ""
     },
     "1040914500": {
