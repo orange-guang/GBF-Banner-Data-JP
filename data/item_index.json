@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-21T05:39:43Z",
-  "count": 2365,
+  "updated_at": "2026-12-21T17:55:04Z",
+  "count": 2367,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -8321,6 +8321,15 @@
       "rarity": "SS Rare",
       "jpname": "ペインキラー",
       "enname": "Painkiller",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "1040320600": {
+      "id": "1040320600",
+      "type": "axe",
+      "rarity": "SS Rare",
+      "jpname": "",
+      "enname": "Fiendaxe of Knowledge Verboten",
       "character_jp": "",
       "character_en": ""
     },
@@ -18806,6 +18815,15 @@
       "rarity": "SS Rare",
       "jpname": "蜘蛛切丸",
       "enname": "Kumogirimaru",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "1040919200": {
+      "id": "1040919200",
+      "type": "katana",
+      "rarity": "SS Rare",
+      "jpname": "",
+      "enname": "Abyssblade of Knowledge Verboten",
       "character_jp": "",
       "character_en": ""
     },
