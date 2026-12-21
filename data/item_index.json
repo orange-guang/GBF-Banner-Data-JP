@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-20T23:34:01Z",
-  "count": 2362,
+  "updated_at": "2026-12-21T05:00:15Z",
+  "count": 2365,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -1094,7 +1094,7 @@
       "rarity": "SS Rare",
       "jpname": "ブルトガング",
       "enname": "Blutgang",
-      "character_jp": "",
+      "character_jp": "黒騎士",
       "character_en": ""
     },
     "1040008800": {
@@ -1490,7 +1490,7 @@
       "rarity": "SS Rare",
       "jpname": "フォールン・ソード",
       "enname": "Fallen Sword",
-      "character_jp": "",
+      "character_jp": "オリヴィエ",
       "character_en": ""
     },
     "1040014400": {
@@ -2030,7 +2030,7 @@
       "rarity": "SS Rare",
       "jpname": "ワールド・エンド",
       "enname": "World Ender",
-      "character_jp": "",
+      "character_jp": "サンダルフォン",
       "character_en": ""
     },
     "1040021000": {
@@ -2327,7 +2327,7 @@
       "rarity": "SS Rare",
       "jpname": "輝剣クラウ・ソラス・ディオン",
       "enname": "Claíomh Solais Díon",
-      "character_jp": "",
+      "character_jp": "シャルロッテ",
       "character_en": ""
     },
     "1040024300": {
@@ -3479,7 +3479,7 @@
       "rarity": "SS Rare",
       "jpname": "パラゾニウム",
       "enname": "Parazonium",
-      "character_jp": "",
+      "character_jp": "オーキス",
       "character_en": ""
     },
     "1040108800": {
@@ -3650,7 +3650,7 @@
       "rarity": "SS Rare",
       "jpname": "刃鏡片",
       "enname": "Mirror-Blade Shard",
-      "character_jp": "",
+      "character_jp": "ブローディア",
       "character_en": ""
     },
     "1040110700": {
@@ -4091,7 +4091,7 @@
       "rarity": "SS Rare",
       "jpname": "ナイト・オブ・アイス",
       "enname": "Knight of Ice",
-      "character_jp": "",
+      "character_jp": "ランスロット",
       "character_en": ""
     },
     "1040115700": {
@@ -4181,7 +4181,7 @@
       "rarity": "SS Rare",
       "jpname": "永遠の落款",
       "enname": "Eternal Signature",
-      "character_jp": "",
+      "character_jp": "ハールート・マールート",
       "character_en": ""
     },
     "1040116700": {
@@ -4199,7 +4199,7 @@
       "rarity": "SS Rare",
       "jpname": "劫風の翼鋭",
       "enname": "Piercing Galewing",
-      "character_jp": "",
+      "character_jp": "イーウィヤ",
       "character_en": ""
     },
     "1040116900": {
@@ -4235,7 +4235,7 @@
       "rarity": "SS Rare",
       "jpname": "迦具夜之扇子",
       "enname": "Kaguya&#039;s Folding Fan",
-      "character_jp": "",
+      "character_jp": "カグヤ",
       "character_en": ""
     },
     "1040117300": {
@@ -4289,7 +4289,7 @@
       "rarity": "SS Rare",
       "jpname": "水天の福音",
       "enname": "Gospel of Water and Sky",
-      "character_jp": "",
+      "character_jp": "ガブリエル",
       "character_en": ""
     },
     "1040117900": {
@@ -4496,7 +4496,7 @@
       "rarity": "SS Rare",
       "jpname": "サンクトリア",
       "enname": "Sanctolia",
-      "character_jp": "",
+      "character_jp": "ユグドラシル",
       "character_en": ""
     },
     "1040121100": {
@@ -4505,7 +4505,7 @@
       "rarity": "SS Rare",
       "jpname": "デコル・シカリウス",
       "enname": "Decorus Sicarius",
-      "character_jp": "",
+      "character_jp": "カトル",
       "character_en": ""
     },
     "1040121200": {
@@ -4640,7 +4640,7 @@
       "rarity": "SS Rare",
       "jpname": "ヴォラン・プニャーレ",
       "enname": "Pugnale dei Volant",
-      "character_jp": "",
+      "character_jp": "マリア・テレサ",
       "character_en": ""
     },
     "1040122700": {
@@ -5225,7 +5225,7 @@
       "rarity": "SS Rare",
       "jpname": "エデン",
       "enname": "Eden",
-      "character_jp": "",
+      "character_jp": "ルシオ",
       "character_en": ""
     },
     "1040207100": {
@@ -5630,7 +5630,7 @@
       "rarity": "SS Rare",
       "jpname": "ガリレオ・サイト",
       "enname": "Galilei&#039;s Insight",
-      "character_jp": "",
+      "character_jp": "エウロペ",
       "character_en": ""
     },
     "1040211700": {
@@ -5729,7 +5729,7 @@
       "rarity": "SS Rare",
       "jpname": "虚無ノ哭風",
       "enname": "Vortex of the Void",
-      "character_jp": "",
+      "character_jp": "グリームニル",
       "character_en": ""
     },
     "1040212800": {
@@ -5792,7 +5792,7 @@
       "rarity": "SS Rare",
       "jpname": "聖布の槍",
       "enname": "Sacred Standard",
-      "character_jp": "",
+      "character_jp": "ジャンヌダルク",
       "character_en": ""
     },
     "1040213500": {
@@ -5963,7 +5963,7 @@
       "rarity": "SS Rare",
       "jpname": "セラステス",
       "enname": "Cerastes",
-      "character_jp": "",
+      "character_jp": "黄金の騎士",
       "character_en": ""
     },
     "1040215400": {
@@ -6269,7 +6269,7 @@
       "rarity": "SS Rare",
       "jpname": "オーナメントパドル",
       "enname": "Ornamented Paddle",
-      "character_jp": "",
+      "character_jp": "ノア",
       "character_en": ""
     },
     "1040218900": {
@@ -6278,7 +6278,7 @@
       "rarity": "SS Rare",
       "jpname": "オーバーライド",
       "enname": "Overrider",
-      "character_jp": "",
+      "character_jp": "ゼタ",
       "character_en": ""
     },
     "1040219000": {
@@ -6440,7 +6440,7 @@
       "rarity": "SS Rare",
       "jpname": "フロストイヴスピア",
       "enname": "Frosty Eve Spear",
-      "character_jp": "",
+      "character_jp": "ゼタ",
       "character_en": ""
     },
     "1040220800": {
@@ -7304,7 +7304,7 @@
       "rarity": "SS Rare",
       "jpname": "サティフィケイト",
       "enname": "Certificus",
-      "character_jp": "",
+      "character_jp": "ヴィーラ",
       "character_en": ""
     },
     "1040309100": {
@@ -7538,7 +7538,7 @@
       "rarity": "SS Rare",
       "jpname": "バブ・エル・マンデブ",
       "enname": "Bab-el-Mandeb",
-      "character_jp": "",
+      "character_jp": "ヘレル・ベン・シャレム",
       "character_en": ""
     },
     "1040311700": {
@@ -7781,7 +7781,7 @@
       "rarity": "SS Rare",
       "jpname": "ペイン・アンド・ストレイン",
       "enname": "Pain and Suffering",
-      "character_jp": "",
+      "character_jp": "リッチ",
       "character_en": ""
     },
     "1040314400": {
@@ -7889,7 +7889,7 @@
       "rarity": "SS Rare",
       "jpname": "水禍の麗傘",
       "enname": "Calamitous Aquashade",
-      "character_jp": "",
+      "character_jp": "ワムデュス",
       "character_en": ""
     },
     "1040315600": {
@@ -8249,7 +8249,7 @@
       "rarity": "SS Rare",
       "jpname": "シャジャラ・ジン",
       "enname": "Jinn Al-Shajarah",
-      "character_jp": "",
+      "character_jp": "ベンヌ",
       "character_en": ""
     },
     "1040319800": {
@@ -9131,7 +9131,7 @@
       "rarity": "SS Rare",
       "jpname": "ブルースフィア",
       "enname": "Blue Sphere",
-      "character_jp": "",
+      "character_jp": "ドランク",
       "character_en": ""
     },
     "1040410100": {
@@ -10076,7 +10076,7 @@
       "rarity": "SS Rare",
       "jpname": "巌迫の躯杖",
       "enname": "Landslide Scepter",
-      "character_jp": "",
+      "character_jp": "ガレヲン",
       "character_en": ""
     },
     "1040420600": {
@@ -10274,7 +10274,7 @@
       "rarity": "SS Rare",
       "jpname": "不死鳥の灯火",
       "enname": "Phoenix&#039;s Torch",
-      "character_jp": "",
+      "character_jp": "フェニー",
       "character_en": ""
     },
     "1040422800": {
@@ -10373,7 +10373,7 @@
       "rarity": "SS Rare",
       "jpname": "均衡の聖杖",
       "enname": "Equilibrium Tannenwand",
-      "character_jp": "",
+      "character_jp": "ゾーイ",
       "character_en": ""
     },
     "1040423900": {
@@ -10535,7 +10535,7 @@
       "rarity": "SS Rare",
       "jpname": "医王善杖",
       "enname": "Staff of the Medicinal Master",
-      "character_jp": "",
+      "character_jp": "バイシュラ",
       "character_en": ""
     },
     "1040425700": {
@@ -10617,6 +10617,15 @@
       "jpname": "天才魔術師の緋装書",
       "enname": "Prodigious Tome of Crimson",
       "character_jp": "",
+      "character_en": ""
+    },
+    "1040426600": {
+      "id": "1040426600",
+      "type": "Staff",
+      "rarity": "SS Rare",
+      "jpname": "第十二猪行祝杖",
+      "enname": "",
+      "character_jp": "クビラ",
       "character_en": ""
     },
     "1040500000": {
@@ -12047,7 +12056,7 @@
       "rarity": "SS Rare",
       "jpname": "ブロックバスター",
       "enname": "Blockbuster",
-      "character_jp": "",
+      "character_jp": "イルノート",
       "character_en": ""
     },
     "1040516800": {
@@ -12722,7 +12731,7 @@
       "rarity": "SS Rare",
       "jpname": "リボン",
       "enname": "Cute Ribbon",
-      "character_jp": "",
+      "character_jp": "ゾーイ",
       "character_en": ""
     },
     "1040606000": {
@@ -14009,7 +14018,7 @@
       "rarity": "SS Rare",
       "jpname": "追熟の烈酒",
       "enname": "Ripening Spirit",
-      "character_jp": "",
+      "character_jp": "ラインハルザ",
       "character_en": ""
     },
     "1040621400": {
@@ -14900,7 +14909,7 @@
       "rarity": "SS Rare",
       "jpname": "悪滅の雷",
       "enname": "Purifying Thunderbolt",
-      "character_jp": "",
+      "character_jp": "シヴァ",
       "character_en": ""
     },
     "1040709100": {
@@ -15269,7 +15278,7 @@
       "rarity": "SS Rare",
       "jpname": "ノクスミーティア",
       "enname": "Nox Meteorum",
-      "character_jp": "",
+      "character_jp": "ユニ",
       "character_en": ""
     },
     "1040713200": {
@@ -15332,7 +15341,7 @@
       "rarity": "SS Rare",
       "jpname": "ルベウス・スティーリア",
       "enname": "Rubea Stiria",
-      "character_jp": "",
+      "character_jp": "ヤチマ",
       "character_en": ""
     },
     "1040713900": {
@@ -16529,7 +16538,7 @@
       "rarity": "SS Rare",
       "jpname": "ケラク",
       "enname": "Kerak",
-      "character_jp": "",
+      "character_jp": "ムゲン",
       "character_en": ""
     },
     "1040812100": {
@@ -16682,7 +16691,7 @@
       "rarity": "SS Rare",
       "jpname": "リンネ",
       "enname": "Radiant Rinne",
-      "character_jp": "",
+      "character_jp": "ネハン",
       "character_en": ""
     },
     "1040813800": {
@@ -16754,7 +16763,7 @@
       "rarity": "SS Rare",
       "jpname": "ハルモニア",
       "enname": "Harmonia",
-      "character_jp": "",
+      "character_jp": "ユニ",
       "character_en": ""
     },
     "1040814600": {
@@ -16862,7 +16871,7 @@
       "rarity": "SS Rare",
       "jpname": "ディアテシア",
       "enname": "Diaitesia",
-      "character_jp": "",
+      "character_jp": "コスモス",
       "character_en": ""
     },
     "1040815800": {
@@ -16907,7 +16916,7 @@
       "rarity": "SS Rare",
       "jpname": "バブ・ベル・ランデヴ",
       "enname": "Bab-Bell Rendezvous",
-      "character_jp": "",
+      "character_jp": "ヘレル・ベン・シャレム",
       "character_en": ""
     },
     "1040816300": {
@@ -16970,7 +16979,7 @@
       "rarity": "SS Rare",
       "jpname": "ワムデュス・サンタ",
       "enname": "Wamdus Santa",
-      "character_jp": "",
+      "character_jp": "ワムデュス",
       "character_en": ""
     },
     "1040817100": {
@@ -17133,6 +17142,15 @@
       "jpname": "イーウィヤ・ポーカス",
       "enname": "Ewiyar-Pocus",
       "character_jp": "",
+      "character_en": ""
+    },
+    "1040818900": {
+      "id": "1040818900",
+      "type": "Harp",
+      "rarity": "SS Rare",
+      "jpname": "ヒガン",
+      "enname": "",
+      "character_jp": "ネハン",
       "character_en": ""
     },
     "1040900000": {
@@ -17672,7 +17690,7 @@
       "rarity": "SS Rare",
       "jpname": "イクサバ",
       "enname": "Ixaba",
-      "character_jp": "",
+      "character_jp": "スツルム",
       "character_en": ""
     },
     "1040906500": {
@@ -18572,7 +18590,7 @@
       "rarity": "SS Rare",
       "jpname": "因果の楔針",
       "enname": "Causality Driver",
-      "character_jp": "",
+      "character_jp": "オロロジャイア",
       "character_en": ""
     },
     "1040916800": {
@@ -18617,7 +18635,7 @@
       "rarity": "SS Rare",
       "jpname": "天干地支刀・戌之威",
       "enname": "Canifortis",
-      "character_jp": "",
+      "character_jp": "バサラ",
       "character_en": ""
     },
     "1040917300": {
@@ -18707,7 +18725,7 @@
       "rarity": "SS Rare",
       "jpname": "断罪の黎刃",
       "enname": "Ebony Retribution",
-      "character_jp": "",
+      "character_jp": "シルヴィア",
       "character_en": ""
     },
     "1040918300": {
@@ -18725,7 +18743,7 @@
       "rarity": "SS Rare",
       "jpname": "絡繰刀・雲隠",
       "enname": "Clockwork Blade: Kumogakure",
-      "character_jp": "",
+      "character_jp": "オクタヴィア",
       "character_en": ""
     },
     "1040918500": {
@@ -21677,6 +21695,15 @@
       "rarity": "SS Rare",
       "jpname": "ポペットバニット",
       "enname": "Poppet Hareloom",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "2040464000": {
+      "id": "2040464000",
+      "type": "Summon",
+      "rarity": "SS Rare",
+      "jpname": "フェアリープリンセス",
+      "enname": "",
       "character_jp": "",
       "character_en": ""
     }
