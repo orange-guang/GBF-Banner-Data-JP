@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-21T05:00:15Z",
+  "updated_at": "2026-12-21T05:39:43Z",
   "count": 2365,
   "characters": {
     "abby": "アビー",
@@ -10621,10 +10621,10 @@
     },
     "1040426600": {
       "id": "1040426600",
-      "type": "Staff",
+      "type": "staff",
       "rarity": "SS Rare",
       "jpname": "第十二猪行祝杖",
-      "enname": "",
+      "enname": "Twelfth Cane of the Passel",
       "character_jp": "クビラ",
       "character_en": ""
     },
@@ -17146,10 +17146,10 @@
     },
     "1040818900": {
       "id": "1040818900",
-      "type": "Harp",
+      "type": "harp",
       "rarity": "SS Rare",
       "jpname": "ヒガン",
-      "enname": "",
+      "enname": "Blooming Higan",
       "character_jp": "ネハン",
       "character_en": ""
     },
@@ -21703,7 +21703,7 @@
       "type": "Summon",
       "rarity": "SS Rare",
       "jpname": "フェアリープリンセス",
-      "enname": "",
+      "enname": "Fairy Princess",
       "character_jp": "",
       "character_en": ""
     }

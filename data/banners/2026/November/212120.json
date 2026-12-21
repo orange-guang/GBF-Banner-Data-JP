@@ -1267,7 +1267,8 @@
       "cum_rate2": 1.877,
       "rate_up": false,
       "character": "Jeanne d'Arc",
-      "jpname": "聖布の槍"
+      "jpname": "聖布の槍",
+      "character_jp": "ジャンヌダルク"
     },
     {
       "name": "Massive Mentor Drill",
