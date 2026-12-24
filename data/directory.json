@@ -1,5 +1,15 @@
 [
   {
+    "id": "212330",
+    "random_key": "3t2h57un",
+    "name": "レジェンド10連ガチャ",
+    "start": "2026/12/24 19:00",
+    "end": "2026/12/25 23:59",
+    "ssr_rate": "3.00%",
+    "path": "/banners/2026/12/212330.json",
+    "source": "live_jp"
+  },
+  {
     "id": "212260",
     "random_key": "6j9bntpo",
     "name": "レジェンド10連ガチャ",
