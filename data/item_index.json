@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-28T03:00:14Z",
+  "updated_at": "2026-12-28T06:29:43Z",
   "count": 2370,
   "characters": {
     "abby": "アビー",
@@ -233,6 +233,7 @@
     "maleagant": "メレアガンス",
     "manamel": "マナマル",
     "manu ponumau": "マヌ＝ポヌマウ",
+    "mapra": "マプラ",
     "maria theresa": "マリア・テレサ",
     "marquiares": "マルキアレス",
     "mars": "マーズ",
@@ -280,6 +281,7 @@
     "noire": "ノワール",
     "notus": "ノトス",
     "novei": "ナーヴェ",
+    "nozuchi": "ノヅチ",
     "octavia": "オクタヴィア",
     "olivia": "オリヴィエ",
     "olivier mira armstrong": "オリヴィエ・ミラ・アームストロング",
@@ -6544,10 +6546,10 @@
     },
     "1040221900": {
       "id": "1040221900",
-      "type": "Spear",
+      "type": "spear",
       "rarity": "SS Rare",
       "jpname": "大精進槍",
-      "enname": "",
+      "enname": "Spear of Great Strength",
       "character_jp": "マプラ",
       "character_en": ""
     },
@@ -14167,10 +14169,10 @@
     },
     "1040622900": {
       "id": "1040622900",
-      "type": "Melee",
+      "type": "melee",
       "rarity": "SS Rare",
       "jpname": "槌之籠手",
-      "enname": "",
+      "enname": "Tsuchinuckle",
       "character_jp": "ノヅチ",
       "character_en": ""
     },
@@ -21748,7 +21750,7 @@
       "type": "Summon",
       "rarity": "SS Rare",
       "jpname": "ウーア・ヒルシュ",
-      "enname": "",
+      "enname": "Urhirsch",
       "character_jp": "",
       "character_en": ""
     }
