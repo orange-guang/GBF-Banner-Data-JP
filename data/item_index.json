@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-27T20:39:47Z",
-  "count": 2367,
+  "updated_at": "2026-12-28T03:00:14Z",
+  "count": 2370,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -6540,6 +6540,15 @@
       "jpname": "アゾット・スパイア",
       "enname": "Azoth Spire",
       "character_jp": "ヴァイト",
+      "character_en": ""
+    },
+    "1040221900": {
+      "id": "1040221900",
+      "type": "Spear",
+      "rarity": "SS Rare",
+      "jpname": "大精進槍",
+      "enname": "",
+      "character_jp": "マプラ",
       "character_en": ""
     },
     "1040300000": {
@@ -14156,6 +14165,15 @@
       "character_jp": "ラー",
       "character_en": ""
     },
+    "1040622900": {
+      "id": "1040622900",
+      "type": "Melee",
+      "rarity": "SS Rare",
+      "jpname": "槌之籠手",
+      "enname": "",
+      "character_jp": "ノヅチ",
+      "character_en": ""
+    },
     "1040700000": {
       "id": "1040700000",
       "type": "bow",
@@ -21722,6 +21740,15 @@
       "rarity": "SS Rare",
       "jpname": "フェアリープリンセス",
       "enname": "Fairy Princess",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "2040466000": {
+      "id": "2040466000",
+      "type": "Summon",
+      "rarity": "SS Rare",
+      "jpname": "ウーア・ヒルシュ",
+      "enname": "",
       "character_jp": "",
       "character_en": ""
     }
