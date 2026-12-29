@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-29T02:57:28Z",
-  "count": 2370,
+  "updated_at": "2026-12-29T12:32:18Z",
+  "count": 2371,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -21742,6 +21742,15 @@
       "rarity": "SS Rare",
       "jpname": "フェアリープリンセス",
       "enname": "Fairy Princess",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "2040465000": {
+      "id": "2040465000",
+      "type": "Summon",
+      "rarity": "SS Rare",
+      "jpname": "十二神将勢揃之図",
+      "enname": "Snapshot of Divine Union",
       "character_jp": "",
       "character_en": ""
     },
