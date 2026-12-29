@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-29T12:32:18Z",
-  "count": 2371,
+  "updated_at": "2026-12-29T22:13:26Z",
+  "count": 2372,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -6551,6 +6551,15 @@
       "jpname": "大精進槍",
       "enname": "Spear of Great Strength",
       "character_jp": "マプラ",
+      "character_en": ""
+    },
+    "1040222000": {
+      "id": "1040222000",
+      "type": "spear",
+      "rarity": "SS Rare",
+      "jpname": "玄濤之鉾",
+      "enname": "Shadowtide Spear",
+      "character_jp": "",
       "character_en": ""
     },
     "1040300000": {
