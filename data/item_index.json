@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-30T22:04:53Z",
-  "count": 2372,
+  "updated_at": "2026-12-31T03:00:13Z",
+  "count": 2376,
   "characters": {
     "abby": "アビー",
     "adam": "アダム",
@@ -772,7 +772,7 @@
       "rarity": "SS Rare",
       "jpname": "ミュルグレス",
       "enname": "Murgleis",
-      "character_jp": "",
+      "character_jp": "カタリナ",
       "character_en": ""
     },
     "1040004700": {
@@ -2131,7 +2131,7 @@
       "rarity": "SS Rare",
       "jpname": "泡沫夢幻",
       "enname": "Evanescence",
-      "character_jp": "",
+      "character_jp": "ナルメア",
       "character_en": ""
     },
     "1040022100": {
@@ -2284,7 +2284,7 @@
       "rarity": "SS Rare",
       "jpname": "ロード・オブ・フレイム",
       "enname": "Lord of Flames",
-      "character_jp": "",
+      "character_jp": "パーシヴァル",
       "character_en": ""
     },
     "1040023800": {
@@ -2464,7 +2464,7 @@
       "rarity": "SS Rare",
       "jpname": "エフェス",
       "enname": "Efes",
-      "character_jp": "",
+      "character_jp": "サンダルフォン",
       "character_en": ""
     },
     "1040026000": {
@@ -2662,7 +2662,7 @@
       "rarity": "SS Rare",
       "jpname": "ヘルデンヒュムネ",
       "enname": "Heldenhymne",
-      "character_jp": "",
+      "character_jp": "ジークフリート",
       "character_en": ""
     },
     "1040028600": {
@@ -2716,7 +2716,7 @@
       "rarity": "SS Rare",
       "jpname": "白耀剣",
       "enname": "White Sword of Splendor",
-      "character_jp": "",
+      "character_jp": "シーザー",
       "character_en": ""
     },
     "1040029300": {
@@ -2734,7 +2734,7 @@
       "rarity": "SS Rare",
       "jpname": "オーダーブリンガー",
       "enname": "Orderbringer",
-      "character_jp": "",
+      "character_jp": "ヴァルフリート",
       "character_en": ""
     },
     "1040029500": {
@@ -2788,7 +2788,7 @@
       "rarity": "SS Rare",
       "jpname": "ラグナロク",
       "enname": "Ragnarok",
-      "character_jp": "",
+      "character_jp": "イド",
       "character_en": ""
     },
     "1040030100": {
@@ -2798,6 +2798,15 @@
       "jpname": "レゾリュートソード",
       "enname": "Sword of Resolve",
       "character_jp": "ファラ",
+      "character_en": ""
+    },
+    "1040030200": {
+      "id": "1040030200",
+      "type": "Sabre",
+      "rarity": "SS Rare",
+      "jpname": "チューニング・ブレード",
+      "enname": "",
+      "character_jp": "ミアミント",
       "character_en": ""
     },
     "1040100000": {
@@ -3229,7 +3238,7 @@
       "rarity": "SS Rare",
       "jpname": "エターナル・ラヴ",
       "enname": "Love Eternal",
-      "character_jp": "",
+      "character_jp": "ロゼッタ",
       "character_en": ""
     },
     "1040105500": {
@@ -3436,7 +3445,7 @@
       "rarity": "SS Rare",
       "jpname": "リユニオン",
       "enname": "Reunion",
-      "character_jp": "",
+      "character_jp": "リーシャ",
       "character_en": ""
     },
     "1040108300": {
@@ -3823,7 +3832,7 @@
       "rarity": "SS Rare",
       "jpname": "アーク",
       "enname": "Ivory Ark",
-      "character_jp": "",
+      "character_jp": "ノア",
       "character_en": ""
     },
     "1040112600": {
@@ -6055,7 +6064,7 @@
       "rarity": "SS Rare",
       "jpname": "アトランティス",
       "enname": "Atlantis",
-      "character_jp": "",
+      "character_jp": "ポセイドン",
       "character_en": ""
     },
     "1040216400": {
@@ -6100,7 +6109,7 @@
       "rarity": "SS Rare",
       "jpname": "呪蝕の骸槍",
       "enname": "Skeletal Eclipse",
-      "character_jp": "",
+      "character_jp": "フェディエル",
       "character_en": ""
     },
     "1040217000": {
@@ -7675,7 +7684,7 @@
       "rarity": "SS Rare",
       "jpname": "八幡薙刀",
       "enname": "Yahata&#039;s Naginata",
-      "character_jp": "",
+      "character_jp": "レオナ",
       "character_en": ""
     },
     "1040313000": {
@@ -7855,7 +7864,7 @@
       "rarity": "SS Rare",
       "jpname": "炎威の翼鎌",
       "enname": "Firestorm Scythe",
-      "character_jp": "",
+      "character_jp": "ウィルナス",
       "character_en": ""
     },
     "1040315000": {
@@ -7936,7 +7945,7 @@
       "rarity": "SS Rare",
       "jpname": "クリムゾンスケイル",
       "enname": "Crimson Scale",
-      "character_jp": "",
+      "character_jp": "ミカエル",
       "character_en": ""
     },
     "1040316000": {
@@ -8152,7 +8161,7 @@
       "rarity": "SS Rare",
       "jpname": "スワン",
       "enname": "Swan",
-      "character_jp": "",
+      "character_jp": "ヴェイン",
       "character_en": ""
     },
     "1040318500": {
@@ -8332,7 +8341,7 @@
       "rarity": "SS Rare",
       "jpname": "菩提心槌",
       "enname": "Bodhicitta Hammer",
-      "character_jp": "",
+      "character_jp": "バドラ",
       "character_en": ""
     },
     "1040320500": {
@@ -8341,7 +8350,7 @@
       "rarity": "SS Rare",
       "jpname": "ペインキラー",
       "enname": "Painkiller",
-      "character_jp": "",
+      "character_jp": "バザラガ",
       "character_en": ""
     },
     "1040320600": {
@@ -8351,6 +8360,15 @@
       "jpname": "禁知の魔鉞",
       "enname": "Fiendaxe of Knowledge Verboten",
       "character_jp": "",
+      "character_en": ""
+    },
+    "1040320700": {
+      "id": "1040320700",
+      "type": "Axe",
+      "rarity": "SS Rare",
+      "jpname": "獄熱の戦杭",
+      "enname": "",
+      "character_jp": "ベルメルヴォルク",
       "character_en": ""
     },
     "1040400200": {
@@ -8692,7 +8710,7 @@
       "rarity": "SS Rare",
       "jpname": "ガンバンテイン",
       "enname": "Gambanteinn",
-      "character_jp": "",
+      "character_jp": "イオ",
       "character_en": ""
     },
     "1040404400": {
@@ -9934,7 +9952,7 @@
       "rarity": "SS Rare",
       "jpname": "ウロボロス・オリジン",
       "enname": "Ouroboros Prime",
-      "character_jp": "",
+      "character_jp": "カリオストロ",
       "character_en": ""
     },
     "1040418700": {
@@ -10879,7 +10897,7 @@
       "rarity": "SS Rare",
       "jpname": "ベネディーア",
       "enname": "Benedia",
-      "character_jp": "",
+      "character_jp": "ラカム",
       "character_en": ""
     },
     "1040502600": {
@@ -11041,7 +11059,7 @@
       "rarity": "SS Rare",
       "jpname": "エーケイ・フォーエイ",
       "enname": "AK-4A",
-      "character_jp": "",
+      "character_jp": "オイゲン",
       "character_en": ""
     },
     "1040504400": {
@@ -12286,6 +12304,15 @@
       "character_jp": "オイゲン",
       "character_en": ""
     },
+    "1040519300": {
+      "id": "1040519300",
+      "type": "Gun",
+      "rarity": "SS Rare",
+      "jpname": "天下無双・鯱之印",
+      "enname": "",
+      "character_jp": "マカラ",
+      "character_en": ""
+    },
     "1040600000": {
       "id": "1040600000",
       "type": "melee",
@@ -13327,7 +13354,7 @@
       "rarity": "SS Rare",
       "jpname": "絶拳",
       "enname": "Fist of Destruction",
-      "character_jp": "",
+      "character_jp": "ラインハルザ",
       "character_en": ""
     },
     "1040612800": {
@@ -13696,7 +13723,7 @@
       "rarity": "SS Rare",
       "jpname": "威光の逆鱗",
       "enname": "Imperious Fury",
-      "character_jp": "",
+      "character_jp": "ル・オー",
       "character_en": ""
     },
     "1040617500": {
@@ -13768,7 +13795,7 @@
       "rarity": "SS Rare",
       "jpname": "パイルスマッシュ",
       "enname": "Pillardriver",
-      "character_jp": "",
+      "character_jp": "ウリエル",
       "character_en": ""
     },
     "1040618300": {
@@ -13885,7 +13912,7 @@
       "rarity": "SS Rare",
       "jpname": "天風の鋭輪",
       "enname": "Galgalim of Gales",
-      "character_jp": "",
+      "character_jp": "ラファエル",
       "character_en": ""
     },
     "1040619600": {
@@ -14092,7 +14119,7 @@
       "rarity": "SS Rare",
       "jpname": "ネビュラ・ガントレット",
       "enname": "Nebula Gauntlets",
-      "character_jp": "",
+      "character_jp": "ミカボシ",
       "character_en": ""
     },
     "1040621900": {
@@ -14920,7 +14947,7 @@
       "rarity": "SS Rare",
       "jpname": "太歳精弓",
       "enname": "Taisai Spirit Bow",
-      "character_jp": "",
+      "character_jp": "フォリア",
       "character_en": ""
     },
     "1040708800": {
@@ -15469,7 +15496,7 @@
       "rarity": "SS Rare",
       "jpname": "マーヴェリック・エーテリアル",
       "enname": "Aetherial Maverick",
-      "character_jp": "",
+      "character_jp": "メーテラ",
       "character_en": ""
     },
     "1040714900": {
@@ -16315,7 +16342,7 @@
       "rarity": "SS Rare",
       "jpname": "ウン・ハイル",
       "enname": "Unheil",
-      "character_jp": "",
+      "character_jp": "フェリ",
       "character_en": ""
     },
     "1040809200": {
@@ -16558,7 +16585,7 @@
       "rarity": "SS Rare",
       "jpname": "シューニャ",
       "enname": "Sunya",
-      "character_jp": "",
+      "character_jp": "レイ",
       "character_en": ""
     },
     "1040811900": {
@@ -18043,7 +18070,7 @@
       "rarity": "SS Rare",
       "jpname": "一期一振",
       "enname": "Ichigo Hitofuri",
-      "character_jp": "",
+      "character_jp": "カイン",
       "character_en": ""
     },
     "1040910100": {
@@ -18178,7 +18205,7 @@
       "rarity": "SS Rare",
       "jpname": "スカイエース",
       "enname": "Sky Ace",
-      "character_jp": "",
+      "character_jp": "モニカ",
       "character_en": ""
     },
     "1040911600": {
@@ -18637,7 +18664,7 @@
       "rarity": "SS Rare",
       "jpname": "ブラッドコーラル",
       "enname": "Bloodwrought Coral",
-      "character_jp": "",
+      "character_jp": "メドゥーサ",
       "character_en": ""
     },
     "1040916900": {
@@ -18664,7 +18691,7 @@
       "rarity": "SS Rare",
       "jpname": "千年護持",
       "enname": "Sennen Goji",
-      "character_jp": "",
+      "character_jp": "ユエル",
       "character_en": ""
     },
     "1040917200": {
@@ -18752,9 +18779,9 @@
       "id": "1040918100",
       "type": "katana",
       "rarity": "SS Rare",
-      "jpname": "エクスキューショナー",
+      "jpname": "エクセキューショナー",
       "enname": "Executioner",
-      "character_jp": "",
+      "character_jp": "サリエル",
       "character_en": ""
     },
     "1040918200": {
@@ -21769,6 +21796,15 @@
       "rarity": "SS Rare",
       "jpname": "ウーア・ヒルシュ",
       "enname": "Urhirsch",
+      "character_jp": "",
+      "character_en": ""
+    },
+    "2040467000": {
+      "id": "2040467000",
+      "type": "Summon",
+      "rarity": "SS Rare",
+      "jpname": "七曜の騎士",
+      "enname": "",
       "character_jp": "",
       "character_en": ""
     }
