@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-31T03:00:13Z",
+  "updated_at": "2026-12-31T06:19:42Z",
   "count": 2376,
   "characters": {
     "abby": "アビー",
@@ -48,6 +48,7 @@
     "barawa and sarya": "バロワ＆サーヤ",
     "basara": "バサラ",
     "beatrix": "ベアトリクス",
+    "belmervolk": "ベルメルヴォルク",
     "benjamin": "ベンジャミン",
     "bennu": "ベンヌ",
     "berceau": "ベルソー",
@@ -229,6 +230,7 @@
     "magisa": "マギサ",
     "magus": "メイガス",
     "mahira": "マキラ",
+    "makara": "マカラ",
     "makura": "マコラ",
     "maleagant": "メレアガンス",
     "manamel": "マナマル",
@@ -246,6 +248,7 @@
     "melleau": "メルゥ",
     "meteon": "ミュオン",
     "metera": "メーテラ",
+    "miamint": "ミアミント",
     "michael": "ミカエル",
     "mikaboshi": "ミカボシ",
     "mikazuki munechika": "三日月宗近",
@@ -2802,10 +2805,10 @@
     },
     "1040030200": {
       "id": "1040030200",
-      "type": "Sabre",
+      "type": "sabre",
       "rarity": "SS Rare",
       "jpname": "チューニング・ブレード",
-      "enname": "",
+      "enname": "Tuning Blade",
       "character_jp": "ミアミント",
       "character_en": ""
     },
@@ -8364,10 +8367,10 @@
     },
     "1040320700": {
       "id": "1040320700",
-      "type": "Axe",
+      "type": "axe",
       "rarity": "SS Rare",
       "jpname": "獄熱の戦杭",
-      "enname": "",
+      "enname": "Hell Heat Warpile",
       "character_jp": "ベルメルヴォルク",
       "character_en": ""
     },
@@ -12306,10 +12309,10 @@
     },
     "1040519300": {
       "id": "1040519300",
-      "type": "Gun",
+      "type": "gun",
       "rarity": "SS Rare",
       "jpname": "天下無双・鯱之印",
-      "enname": "",
+      "enname": "Shachinovus",
       "character_jp": "マカラ",
       "character_en": ""
     },
@@ -18779,7 +18782,7 @@
       "id": "1040918100",
       "type": "katana",
       "rarity": "SS Rare",
-      "jpname": "エクセキューショナー",
+      "jpname": "エクスキューショナー",
       "enname": "Executioner",
       "character_jp": "サリエル",
       "character_en": ""
@@ -21804,7 +21807,7 @@
       "type": "Summon",
       "rarity": "SS Rare",
       "jpname": "七曜の騎士",
-      "enname": "",
+      "enname": "Luminary Knights",
       "character_jp": "",
       "character_en": ""
     }
